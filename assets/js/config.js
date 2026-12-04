@@ -8,7 +8,7 @@ window.APP_CONFIG = {
 
   // URL Web App Google Apps Script (lihat folder apps-script/ dan PANDUAN.md).
   // Kosongkan ("") bila belum dipasang → form akan otomatis memakai mode email (mailto).
-  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbwiS6-kbCm5O0CcWKUnlvkW0Nqvo27e5MT8HrhFDqTQM2gWcLXbV5v7pUFmVepVpolUPQ/exec",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycby3EL2zE1sseN8N92lVpWHJ8oRqLYuCuQT8EBrjasExxYvjEIErvLVkmoH2mWDsrw84gQ/exec",
 
   // Sinkron langsung dari Google Sheet database (file harus "Siapa saja yang memiliki link dapat melihat").
   // Jika gagal (offline / akses ditutup), website memakai snapshot data di assets/js/data-snapshot.js
